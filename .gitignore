@@ -1,0 +1,46 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Dependencies
+node_modules/
+**/packages/
+*.nupkg
+
+# Build outputs (源码侧)
+**/obj/
+**/bin/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+!06.CoreServer/Release Assemblies/
+!06.CoreServer/Release Assemblies/**
+
+# Logs / caches
+*.log
+npm-debug.log*
+yarn-error.log*
+.cache/
+dist/
+.temp/
+
+# Secrets / local env（仓库为公开库，禁止提交连接串与密钥）
+.env
+.env.*
+**/appsettings.json
+**/appsettings.*.json
+**/Config/appsettings.json
+**/Config/appsettings.*.json
+**/service.info.json
+**/Nlog.config
+**/Nlog.*.config
+
+# Large local archives
+*.rar
+*.7z
